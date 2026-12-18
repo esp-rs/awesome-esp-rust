@@ -148,6 +148,7 @@ Reusable libraries and library collections built on top of `esp-hal`.
 - [onebitdawn](https://github.com/anarsoul/onebitdawn) - Chiptune alarm clock firmware for the HU-058 LED clock kits, with the kit's 8051 replaced by an ESP32-C3. Built with `esp-hal` and Embassy: the display is scanned by quad SPI used as a four-wire pattern generator on a looping DMA transfer, and sound clips are played through I2S with the PCM-to-PDM converter. NTP time, alarm melodies, web UI, Home Assistant integration over MQTT and OTA updates with rollback.
 - [moody-box](https://github.com/bjoernQ/moody-box) - Voice-reactive robot eyes for the ESP32-S3-BOX-3, built with `esp-hal` and Embassy. Records speech, sends it to the Google Gemini API to pick an emotion, then changes the on-screen mood and color and plays a matching sound.
 - [moody-chat-s3box](https://github.com/bjoernQ/moody-chat-s3box) - Voice companion for the ESP32-S3-BOX-3 that holds real-time conversations over the Gemini Live API and stores a distilled memory of past chats in flash. Built with `esp-hal` and Embassy.
+- [epd-reader](https://github.com/longxiangam/epd-reader) - An e-ink book reader based on ESP32-C3 with a 4.2" e-paper display, written in pure `no_std` Rust with `esp-hal` and [Embassy](https://embassy.dev). Supports TXT books with TTF vector fonts, weather forecast, lunar calendar, stock quotes, BMP viewer and QR-code Wi-Fi provisioning.
 
 ## License
 
