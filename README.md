@@ -65,7 +65,7 @@ You can usually find community members (including some employees of Espressif) i
 - [esp-web-flash-server](https://github.com/bjoernQ/esp-web-flash-server) - WebSocket server for flashing from Visual Studio Code Remote Containers using a web browser.
 - [wokwi-server](https://github.com/MabezDev/wokwi-server) - WebSocket server for running simulations in [Wokwi](https://wokwi.com/) from Visual Studio Code Remote Containers using a web browser.
 - [Wokwi Simulator](https://wokwi.com/rust) - Web browser simulator that supports Rust language on ESP32 chips.
-- [jumperwire](https://jumperwire.dev) - Browser and CLI simulator for the ESP32 family running unmodified `esp-hal` and Embassy ELFs with analog breadboard physics, logic analyzer, and GDB support.
+ - [jumperwire](https://jumperwire.dev) - Free, closed-source browser and CLI simulator for ESP32, ESP32-C3, ESP32-S3 and ESP32-C6 that runs `esp-hal` and Embassy ELFs with analog circuit simulation, a logic analyzer and a GDB server.
 
 ## Templates
 
