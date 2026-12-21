@@ -64,7 +64,6 @@ You can usually find community members (including some employees of Espressif) i
 - [probe-rs](https://github.com/probe-rs/probe-rs) - Debugging toolset and library for flashing and debugging embedded ARM and RISC-V targets, including the RISC-V ESP32 chips, from a separate host.
 - [esp-web-flash-server](https://github.com/bjoernQ/esp-web-flash-server) - WebSocket server for flashing from Visual Studio Code Remote Containers using a web browser.
 - [wokwi-server](https://github.com/MabezDev/wokwi-server) - WebSocket server for running simulations in [Wokwi](https://wokwi.com/) from Visual Studio Code Remote Containers using a web browser.
-- [Wokwi Simulator](https://wokwi.com/rust) - Web browser simulator that supports Rust language on ESP32 chips.
 
 ## Templates
 
